@@ -1,0 +1,11 @@
+ticker,company,current_price,market_cap,pe_ratio,eps,dividend_yield,52_week_high,52_week_low,analyst_sentiment,volatility_level
+AAPL,Apple,212.40,3250.0,31.2,6.81,0.5,235.00,172.10,Positive,Medium
+MSFT,Microsoft,472.15,3510.0,35.8,13.19,0.7,489.50,360.40,Positive,Medium
+NVDA,Nvidia,148.30,3640.0,46.5,3.19,0.1,158.20,82.50,Positive,High
+AMZN,Amazon,219.75,2310.0,41.0,5.36,0.0,235.80,165.30,Positive,Medium
+TSLA,Tesla,248.60,795.0,59.4,4.18,0.0,299.20,138.80,Neutral,High
+JPM,JPMorgan Chase,261.35,728.0,13.7,19.08,2.0,280.00,190.60,Positive,Medium
+WMT,Walmart,101.20,815.0,39.1,2.59,0.9,108.40,72.80,Positive,Low
+PFE,Pfizer,30.80,174.0,16.2,1.90,5.4,36.90,24.30,Neutral,Medium
+NFLX,Netflix,722.45,307.0,38.9,18.57,0.0,755.00,445.20,Positive,High
+XOM,ExxonMobil,117.80,522.0,14.8,7.96,3.3,126.50,96.80,Neutral,Medium
